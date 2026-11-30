@@ -8,11 +8,11 @@
     "publishedAt": "2026-11-10T09:19:30.056Z"
   },
   "kiosk": {
-    "versionCode": 15,
+    "versionCode": 16,
     "versionName": "1.0.1",
-    "url": "https://github.com/rotundorafael/matkia-releases/releases/download/v15-kiosk/matkia-kiosk-15.apk",
-    "md5": "6ea4f3bacbedbeb02051fbf4314e8c5d",
-    "notes": "Atrás ya no sale de los canales; Actualizar lista recarga sin salir; los canales arrancan un poco antes",
-    "publishedAt": "2026-11-30T12:05:21.077Z"
+    "url": "https://github.com/rotundorafael/matkia-releases/releases/download/v16-kiosk/matkia-kiosk-16.apk",
+    "md5": "e50b0b2eba262c9ab89f3b224803db81",
+    "notes": "Corrige el círculo de carga tras actualizar; Atrás no sale de los canales; Actualizar lista recarga sin salir",
+    "publishedAt": "2026-11-30T13:55:58.975Z"
   }
 }
